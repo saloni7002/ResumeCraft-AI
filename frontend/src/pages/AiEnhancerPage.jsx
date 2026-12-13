@@ -57,7 +57,7 @@ function AiEnhancerPage({ onBackToOverview }) {
 
     try {
       const response = await fetch(
-        'http://127.0.0.1:8001/api/v1/improve',
+        `${import.meta.env.VITE_API_URL}/api/v1/improve`,
         {
           method: 'POST',
           headers: {
