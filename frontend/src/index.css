@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+/*
+  Emerald Professional Theme Tokens
+  Defined using Tailwind CSS v4 @theme so utility classes like
+  bg-emerald-bg, bg-emerald-sidebar, text-emerald-ink, etc. work everywhere.
+*/
+@theme {
+  --color-emerald-bg: #F8FAF7;
+  --color-emerald-sidebar: #123C32;
+  --color-emerald-primary: #168568;
+  --color-emerald-accent: #20A67A;
+  --color-emerald-card: #FFFFFF;
+  --color-emerald-ink: #1F2937;
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--color-emerald-bg);
+    color: var(--color-emerald-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
