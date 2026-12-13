@@ -1,4 +1,7 @@
 # ResumeCraft AI – AI-Powered Resume Bullet Point Improver
+## Live Demo
+
+[Open ResumeCraft AI](https://resume-craft-ai-rho.vercel.app/)
 
 ResumeCraft AI is an AI-powered web application that helps users improve their resume bullet points and make them more professional, clear, and recruiter-friendly.
 
@@ -53,8 +56,7 @@ ResumeCraft-AI/
 ├── backend/
 │   ├── main.py
 │   ├── requirements.txt
-│   ├── .env
-│   └── .venv/
+│   
 │
 └── README.md
 ```
@@ -64,7 +66,7 @@ ResumeCraft-AI/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/saloni7002/ResumeCraft-AI.git
 cd ResumeCraft-AI
 ```
 
@@ -168,7 +170,11 @@ This endpoint accepts resume details and returns an AI-improved bullet point wit
 
 ## Project Status
 
-The frontend, FastAPI backend, and Groq AI integration have been implemented and tested locally.
+- Frontend successfully deployed on Vercel.
+- Backend successfully deployed on Render.
+- Groq AI integration working.
+- API connection tested successfully.
+- Main features tested successfully.
 
 ## Future Enhancements
 
